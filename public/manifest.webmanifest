@@ -1,0 +1,17 @@
+{
+  "name": "BreatheWise AI — Urban Air Quality Assistant",
+  "short_name": "BreatheWise AI",
+  "description": "Privacy-first urban air quality assistant helping families and communities navigate winter smog.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#E9EDE8",
+  "theme_color": "#245B45",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
